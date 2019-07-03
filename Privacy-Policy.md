@@ -11,7 +11,7 @@ However Torrent-clipper makes use of Google Chrome's [storage API][1], specific 
 
 The user can easily opt-out via not being logged into a Google account, as the sync function will then default to saving the data locally.
 
-As such any data provided while signed-in to a Google Account is only handled by Google itself [Google's Privacy Policy] [2].
+As such any data provided while signed-in to a Google Account is only handled by Google itself [(Google's Privacy Policy)][2].
 
 This Policy is susceptible to change in regards to how Torrent-clipper utilizes the storage API, but not it's collect-no-data policy. 
 
