@@ -7,4 +7,7 @@
 * Transmission1
 * µTorrent
 * qBittorrent1,2,3
-1 Supports download directories/paths 2 Supports labels/categories 3 Supports client specific extra options (sequential download, etc.)
+
+1. Supports download directories/paths 
+2. Supports labels/categories 
+3. Supports client specific extra options (sequential download, etc.)
